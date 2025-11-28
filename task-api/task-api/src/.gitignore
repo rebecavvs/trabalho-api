@@ -1,2 +1,18 @@
+# Dependências do Node
 node_modules/
+
+# Arquivos de ambiente (senhas, tokens, etc)
 .env
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Prisma
+prisma/migrations/
+
+# Pastas temporárias
+dist/
+build/
